@@ -1,0 +1,176 @@
+{
+  "date": "2026-03-17",
+  "dateLabel": "Tuesday, March 17",
+  "contentItems": [
+    {
+      "type": "news",
+      "source": "CNBC",
+      "sourceEmoji": "\ud83d\udcc8",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Jensen Huang Sees $1 Trillion in Chip Orders Through 2027",
+      "desc": "In the most jaw-dropping moment of a nearly three-hour GTC keynote, Nvidia's CEO doubled his prior forecast -- claiming he now sees $1 trillion in Blackwell and Vera Rubin chip orders through 2027, up from $500 billion just a year ago. Nvidia stock rose ~2% on the news, with the company now valued at roughly $4.5 trillion.",
+      "time": "5 min read",
+      "url": "https://www.cnbc.com/2026/03/16/nvidia-gtc-2026-ceo-jensen-huang-keynote-blackwell-vera-rubin.html"
+    },
+    {
+      "type": "news",
+      "source": "Nvidia Blog",
+      "sourceEmoji": "\ud83d\ude80",
+      "badge": "milestone",
+      "badgeLabel": "Milestone",
+      "title": "NemoClaw: Nvidia Goes All-In on OpenClaw for Enterprise AI Agents",
+      "desc": "Nvidia launched NemoClaw, an open-source stack that pairs OpenClaw with the new OpenShell runtime for secure, always-on AI agents. Jensen called OpenClaw 'the most popular open source project in the history of humanity' and said every company needs an OpenClaw strategy. It's Nvidia's bid to become the policy engine for agentic AI everywhere.",
+      "time": "7 min read",
+      "url": "https://blogs.nvidia.com/blog/gtc-2026-news/"
+    },
+    {
+      "type": "news",
+      "source": "Yahoo Finance",
+      "sourceEmoji": "\ud83d\udcb0",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Nvidia Unveils Groq 3 LPU -- The Inference Chip That Changes Everything",
+      "desc": "The $20 billion Groq acqui-hire pays off. Nvidia revealed the Groq 3 LPU, a dedicated inference accelerator built into the new LPX rack with 256 LPUs. Paired with Vera Rubin NVL72, it delivers 35x higher inference throughput per megawatt and 10x more revenue opportunity for trillion-parameter models. Samsung is manufacturing the chip.",
+      "time": "6 min read",
+      "url": "https://finance.yahoo.com/news/nvidia-launches-groq-3-ai-chip-and-cpu-server-aimed-at-intel-during-gtc-2026-200529139.html"
+    },
+    {
+      "type": "news",
+      "source": "Reuters",
+      "sourceEmoji": "\ud83d\udcb0",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "OpenAI and Anthropic Both Courting Private Equity for Enterprise AI JVs",
+      "desc": "The enterprise AI arms race just got a PE twist. OpenAI is in advanced talks with TPG, Bain, Advent, and Brookfield on a ~$10 billion joint venture to push AI into portfolio companies. Meanwhile, Anthropic is doing the same with Blackstone and Hellman & Friedman at ~$1 billion. Both are racing toward IPOs this year.",
+      "time": "6 min read",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveopenai-courts-private-equity-to-join-enterprise-ai-venture-sources-say-4563001"
+    },
+    {
+      "type": "news",
+      "source": "Investing.com",
+      "sourceEmoji": "\ud83d\udcb0",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Meta Signs $27 Billion AI Infrastructure Deal with Nebius",
+      "desc": "Meta is going big on external AI compute. The company signed a 5-year, $27 billion deal with Nebius (the Nvidia-backed neocloud) -- $12B for dedicated GPU clusters and $15B for excess capacity buyback. This comes just days after Nvidia invested $2 billion for an 8.3% stake in Nebius. The AI infrastructure game is getting wild.",
+      "time": "4 min read",
+      "url": "https://www.investing.com/news/stock-market-news/nebius-signs-ai-infrastructure-deals-with-meta-worth-up-to-27-billion-over-5-years-4562491"
+    },
+    {
+      "type": "video",
+      "source": "NVIDIA (YouTube)",
+      "sourceEmoji": "\ud83d\udcfa",
+      "badge": "must-watch",
+      "badgeLabel": "Must-Watch",
+      "title": "Full GTC 2026 Keynote: Jensen Huang's Nearly 3-Hour AI Manifesto",
+      "desc": "The full, uncut keynote already has 470K+ views and counting. Jensen covered Vera Rubin, Groq 3, NemoClaw, DLSS 5, space data centers, Disney's Olaf robot, Feynman architecture preview, and the $1T forecast. If you only watch one tech keynote this year, this is it.",
+      "time": "2 hr 56 min",
+      "url": "https://www.youtube.com/watch?v=jw_o0xr8MWU"
+    },
+    {
+      "type": "video",
+      "source": "CNET (YouTube)",
+      "sourceEmoji": "\ud83d\udcfa",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "NVIDIA GTC 2026 Keynote: Everything That Happened in 12 Minutes",
+      "desc": "Don't have three hours? CNET's 12-minute supercut hits all the big moments -- the OpenClaw partnership, Uber robotaxi fleet plans, Disney's Olaf robot walking on stage, and the $1 trillion bombshell. Already at 49K views in its first few hours. Perfect for the time-strapped.",
+      "time": "12 min",
+      "url": "https://www.youtube.com/watch?v=X2i_8O75_Os"
+    },
+    {
+      "type": "podcast",
+      "source": "Bloomberg Technology",
+      "sourceEmoji": "\ud83c\udf99\ufe0f",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "Meta's AI Compute Expansion, OpenAI's PE Play, and GTC Kickoff",
+      "desc": "Caroline Hyde and Ed Ludlow break down a monster news day: Meta's Nebius compute deal and layoff fallout, OpenAI's private equity joint venture talks, and all the expectations heading into Jensen's keynote. Sharp financial analysis of what the GTC announcements mean for the AI market.",
+      "time": "44 min",
+      "url": "https://www.youtube.com/watch?v=buuLLZH6gNU"
+    },
+    {
+      "type": "podcast",
+      "source": "Latent Space",
+      "sourceEmoji": "\ud83c\udf99\ufe0f",
+      "badge": "deep-dive",
+      "badgeLabel": "Deep Dive",
+      "title": "Retrieval After RAG: Hybrid Search, Agents, and Database Design",
+      "desc": "The AI Engineer Podcast sits down with Simon Eskildsen of Turbopuffer for a deep technical dive into how retrieval is evolving beyond basic RAG. Covers hybrid search architectures, agent-native database design, and why the retrieval layer matters more than ever as agentic systems scale.",
+      "time": "1 hr 1 min",
+      "url": "https://www.latent.space/p/box"
+    },
+    {
+      "type": "tool",
+      "source": "Nvidia",
+      "sourceEmoji": "\ud83d\udee0\ufe0f",
+      "badge": "milestone",
+      "badgeLabel": "Milestone",
+      "title": "DLSS 5: Nvidia Fuses 3D Graphics with Generative AI for Photoreal Gaming",
+      "desc": "The biggest graphics leap since ray tracing. DLSS 5 uses a neural rendering model trained to understand scene semantics -- characters, hair, fabric, lighting -- and infuses real-time 4K frames with photoreal materials. Coming this fall. Demonstrated in Resident Evil: Requiem, Hogwarts Legacy, and Starfield.",
+      "time": "5 min read",
+      "url": "https://techcrunch.com/2026/03/16/nvidias-dlss-5-uses-generative-ai-to-boost-photo-realism-in-video-games-with-ambitions-beyond-gaming/"
+    },
+    {
+      "type": "tool",
+      "source": "PCMag",
+      "sourceEmoji": "\ud83d\ude80",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "Nvidia Space-1: AI Data Centers Are Going to Orbit",
+      "desc": "Not a joke. Nvidia unveiled the Vera Rubin Space-1 Module -- 25x the AI compute of an H100, designed for satellites and orbital stations. Partners include Axiom Space, Planet Labs, and StarCloud (which already flew an H100 to orbit last year). Jensen says the cooling problem in vacuum is the last frontier.",
+      "time": "4 min read",
+      "url": "https://au.pcmag.com/ai/116575/nvidia-debuts-an-ai-chip-for-space-based-data-centers"
+    },
+    {
+      "type": "research",
+      "source": "Disney / Nvidia / DeepMind",
+      "sourceEmoji": "\ud83d\udd2c",
+      "badge": "viral",
+      "badgeLabel": "Viral",
+      "title": "Disney's Olaf Robot Steals the GTC Show -- Powered by Newton Physics Engine",
+      "desc": "The most talked-about moment at GTC wasn't a chip. Disney's free-roaming Olaf robot walked on stage, trained via reinforcement learning in Nvidia's Kamino simulator using the Newton physics engine (co-developed with Google DeepMind). Olaf debuts at Disneyland Paris March 29. The future of physical AI is a snowman.",
+      "time": "4 min read",
+      "url": "https://disneyexperiences.com/nvidia-gtc-olaf-robotic-character/"
+    },
+    {
+      "type": "research",
+      "source": "Nvidia Developer Blog",
+      "sourceEmoji": "\ud83d\udd2c",
+      "badge": "deep-dive",
+      "badgeLabel": "Deep Dive",
+      "title": "Inside Groq 3 LPX: How Nvidia's New Inference Architecture Actually Works",
+      "desc": "The technical deep dive for the hardware nerds. 256 interconnected LPUs per rack, 96 C2C links at 112 Gbps each, 2.5 TB/s bidirectional bandwidth, all compiler-controlled for deterministic latency. Co-designed with Vera Rubin NVL72 to split inference across GPUs (prefill/attention) and LPUs (decode/FFN). This is the heterogeneous AI factory playbook.",
+      "time": "12 min read",
+      "url": "https://developer.nvidia.com/blog/inside-nvidia-groq-3-lpx-the-low-latency-inference-accelerator-for-the-nvidia-vera-rubin-platform/"
+    }
+  ],
+  "watchingStories": [
+    {
+      "emoji": "\ud83c\udfed",
+      "title": "Nvidia's Vertical Integration Endgame",
+      "desc": "GTC 2026 made it crystal clear: Nvidia isn't a chip company anymore. With Vera Rubin GPUs, Vera CPUs, Groq 3 LPUs, NemoClaw software, and now space modules, Jensen is building the entire AI stack from silicon to orbit. The Feynman architecture preview (2028, TSMC 1.6nm, silicon photonics) shows they're not slowing down. The question isn't who competes with Nvidia -- it's whether anyone even can.",
+      "sources": ["CNBC", "Tom's Guide", "Nvidia Blog", "TechRadar"]
+    },
+    {
+      "emoji": "\ud83e\udd1d",
+      "title": "The PE-AI Gold Rush: OpenAI and Anthropic Both Want Your Portfolio",
+      "desc": "Both frontier AI labs are aggressively courting private equity firms to push enterprise AI adoption. OpenAI's $10B JV with TPG/Bain/Advent/Brookfield vs. Anthropic's ~$1B deal with Blackstone/Hellman & Friedman. This isn't just about revenue -- it's about embedding AI agents deep into thousands of portfolio companies before IPO. The enterprise distribution war is the real AI race now.",
+      "sources": ["Reuters", "The Information", "Forbes"]
+    },
+    {
+      "emoji": "\ud83e\udd16",
+      "title": "Physical AI Goes Mainstream",
+      "desc": "Disney's Olaf robot stole the show, but the real story is the ecosystem: Newton physics engine (Nvidia + DeepMind + Disney), GROOT N1 humanoid foundation model, Alpamayo for self-driving, healthcare surgical robotics with CMR Surgical and J&J MedTech. Nvidia is betting that AI's next chapter isn't chatbots -- it's robots that walk, drive, and operate. The simulation-to-reality pipeline is finally working at scale.",
+      "sources": ["Disney Experiences", "Nvidia Newsroom", "Tom's Guide", "Two Minute Papers"]
+    },
+    {
+      "emoji": "\ud83d\udcbb",
+      "title": "The Agentic OS War: NemoClaw vs. Everyone",
+      "desc": "Nvidia calling OpenClaw 'the operating system of agentic computers' and wrapping it with enterprise security (OpenShell, NemoClaw) is a massive strategic move. With Microsoft Security already integrating and DGX Spark as the hardware play, Nvidia wants to own the agent runtime layer. Meanwhile OpenAI's Frontier Alliances and Anthropic's Copilot products are competing for the same turf. Every SaaS company is now an agent platform.",
+      "sources": ["Wired", "Nvidia Blog", "Forbes", "CNBC"]
+    }
+  ],
+  "developingItems": null
+}

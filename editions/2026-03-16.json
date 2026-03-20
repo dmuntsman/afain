@@ -1,0 +1,176 @@
+{
+  "date": "2026-03-16",
+  "dateLabel": "Monday, March 16",
+  "contentItems": [
+    {
+      "type": "news",
+      "source": "Nvidia / TechCrunch",
+      "sourceEmoji": "📰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Nvidia GTC 2026 Kicks Off Today: Jensen Huang Takes the Stage at 2 PM ET",
+      "desc": "The 'Woodstock of AI' begins today in San Jose with 30,000 attendees from 190 countries. Jensen Huang's two-hour keynote at 11 AM PT streams free. Expected reveals: NemoClaw enterprise AI agent platform, Vera Rubin deep-dives (10x cheaper inference, 4x fewer GPUs for training), new inference chips with Groq tech, N1 ARM laptop CPUs, and a deal with Mira Murati's Thinking Machines Lab. This is the event that sets the AI agenda for the next year.",
+      "time": "4 min read",
+      "url": "https://techcrunch.com/2026/03/12/how-to-watch-jensen-huangs-nvidia-gtc-2026-keynote/"
+    },
+    {
+      "type": "news",
+      "source": "Reuters / Forbes",
+      "sourceEmoji": "💰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Meta Planning 20% Layoffs as AI Costs Mount and Avocado Model Flops",
+      "desc": "The hits keep coming for Zuckerberg. Reuters reports Meta is preparing to cut up to 20% of its workforce (~16,000 jobs), while the NYT revealed its next-gen AI model 'Avocado' has been delayed to May after underperforming Google's Gemini 3.0. Meta's stock is down 23% and execs have explored licensing Gemini as a stopgap. The company that bet everything on AI is now bleeding from that bet.",
+      "time": "6 min read",
+      "url": "https://www.reuters.com/business/world-at-work/meta-planning-sweeping-layoffs-ai-costs-mount-2026-03-14/"
+    },
+    {
+      "type": "news",
+      "source": "TechCrunch / WSJ / Bloomberg",
+      "sourceEmoji": "📰",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "xAI in Freefall: Only 2 of 11 Co-Founders Remain as Musk Admits 'Not Built Right'",
+      "desc": "Musk's AI startup is in crisis mode. This week saw two more co-founders exit (Zihang Dai and Guodong Zhang), leaving just 2 of the original 11. Musk admitted on X that 'xAI was not built right first time around.' The coding division is falling behind Claude Code and Codex, the Macrohard project has stalled, and SpaceX/Tesla execs have been parachuted in to evaluate staff. The company just hired Cursor's product engineering leads to try to turn things around.",
+      "time": "7 min read",
+      "url": "https://techcrunch.com/2026/03/13/not-built-right-the-first-time-musks-xai-is-starting-over-again-again/"
+    },
+    {
+      "type": "news",
+      "source": "WSJ / Reuters / Fortune",
+      "sourceEmoji": "📰",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Adobe CEO Shantanu Narayen to Step Down After 18 Years Amid AI Disruption",
+      "desc": "The architect of Adobe's cloud transformation is leaving. Narayen announced he'll step down once a successor is found, after investors grew impatient with the company's AI-driven revenue despite higher sales. Shares fell 7.5%. The departure signals that even the most entrenched software companies aren't safe from AI disruption at the leadership level.",
+      "time": "4 min read",
+      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/adobe-announces-ceo-transition-shares-fall-2026-03-12/"
+    },
+    {
+      "type": "news",
+      "source": "Reuters / Bloomberg / WSJ",
+      "sourceEmoji": "💰",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Amazon + Cerebras: AWS to Offer Lightning-Fast AI Inference Starting H2 2026",
+      "desc": "Amazon is pairing Cerebras' giant wafer-scale chips with its own Trainium 3 processors for a new kind of inference service. Cerebras handles response generation while Trainium processes prompts. It's a novel two-chip architecture that could dramatically cut inference latency. Available on AWS in the second half of 2026.",
+      "time": "4 min read",
+      "url": "https://www.reuters.com/business/retail-consumer/cerebras-systems-amazon-strike-deal-offer-cerebras-ai-chips-amazons-cloud-2026-03-13/"
+    },
+    {
+      "type": "video",
+      "source": "All-In Podcast",
+      "sourceEmoji": "📺",
+      "badge": "must-watch",
+      "badgeLabel": "Must Watch",
+      "title": "Iran War, Oil Shock, Off Ramps, AI's Revenue Explosion and PR Nightmare",
+      "desc": "569K views and counting. The besties welcome Brad Gerstner (Altimeter) for a wide-ranging episode covering the Iran War economic fallout, AI's revenue explosion (Anthropic and OpenAI scaling faster than any company ever), AI's growing PR disaster, and open source's future. The AI revenue segment starting at 27:05 is the must-watch section.",
+      "time": "80 min watch",
+      "url": "https://www.youtube.com/watch?v=HiVej9_fvl8"
+    },
+    {
+      "type": "video",
+      "source": "Nvidia",
+      "sourceEmoji": "📺",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Nvidia GTC 2026 Keynote Teaser: 'He's Back. The Leather Jacket. The Vision.'",
+      "desc": "Nvidia's teaser for today's keynote has been making the rounds all weekend. The SAP Center is prepped, the preshow starts at 8 AM PT with Sarah Guo, Gavin Baker, and Alfred Lin interviewing industry leaders. The keynote at 11 AM PT streams free at nvidia.com. Expect two hours of announcements that could reshape AI infrastructure for the next 18 months.",
+      "time": "2 hr keynote",
+      "url": "https://www.nvidia.com/gtc/keynote/"
+    },
+    {
+      "type": "podcast",
+      "source": "Latent Space",
+      "sourceEmoji": "🎙️",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "Nvidia's AI Engineers: Agent Inference at Planetary Scale (Pre-GTC Special)",
+      "desc": "Latent Space dropped a pre-GTC special episode with Nvidia engineers diving into the infrastructure behind agentic AI inference. Kyle, Nader, Vibhu, and swyx break down what it takes to run AI agents at planetary scale, the shift from training to inference economics, and what to watch for at GTC. Perfect primer for today's keynote.",
+      "time": "60 min listen",
+      "url": "https://www.latent.space/p/nvidia-brev-dynamo"
+    },
+    {
+      "type": "podcast",
+      "source": "AI Daily Brief",
+      "sourceEmoji": "🎙️",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "The 16 Coolest Agents I've Built So Far",
+      "desc": "NLW ranks his top 16 AI agents in a March Madness-style bracket, from OpenClaw bots to custom automation workflows. A fun, practical listen that cuts through the hype to show what agents can actually do right now. Perfect Sunday/Monday commute content.",
+      "time": "20 min listen",
+      "url": "https://www.youtube.com/watch?v=CnxQpf02_js"
+    },
+    {
+      "type": "tool",
+      "source": "Microsoft",
+      "sourceEmoji": "🏥",
+      "badge": "milestone",
+      "badgeLabel": "Milestone",
+      "title": "Microsoft Launches Copilot Health: AI That Reads Your Medical Records",
+      "desc": "Microsoft's most ambitious consumer health play yet. Copilot Health connects to 50,000+ U.S. hospitals via HealthEx, integrates wearable data from Apple Health/Oura/Fitbit, and uses AI to surface personalized health insights. Already handling 50M+ health questions daily. Microsoft calls it a step toward 'medical superintelligence.' Joins OpenAI's ChatGPT Health and Anthropic's Claude for Healthcare in the AI health wars.",
+      "time": "5 min read",
+      "url": "https://fortune.com/2026/03/12/microsoft-copilot-health-ai-medical-personal-health-data/"
+    },
+    {
+      "type": "tool",
+      "source": "Nvidia / Wired",
+      "sourceEmoji": "🛠️",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "NemoClaw: Nvidia's Open-Source Enterprise AI Agent Platform",
+      "desc": "Ahead of GTC, Nvidia confirmed NemoClaw -- an open-source platform for building and deploying enterprise AI agents. Think OpenClaw but corporate-grade. It gives businesses a structured way to roll out agents that handle multi-step workflow tasks autonomously. Expected to officially launch during today's keynote.",
+      "time": "4 min read",
+      "url": "https://www.wired.com/story/nvidia-planning-ai-agent-platform-launch-open-source/"
+    },
+    {
+      "type": "research",
+      "source": "Nature / Texas A&M",
+      "sourceEmoji": "🔬",
+      "badge": "paper",
+      "badgeLabel": "Paper",
+      "title": "Humanity's Last Exam: The 2,500-Question Benchmark That AI Can't Pass",
+      "desc": "Nearly 1,000 experts created the hardest AI test ever, published in Nature. It spans math, humanities, natural sciences, and ancient languages -- with any question solvable by current AI removed. Results: GPT-4o scored 2.7%, Claude 3.5 Sonnet hit 4.1%, and even Claude Opus 4.6 only reached ~40-50%. The gap between AI and genuine expert-level knowledge is still enormous.",
+      "time": "10 min read",
+      "url": "https://www.sciencedaily.com/releases/2026/03/260313002650.htm"
+    },
+    {
+      "type": "news",
+      "source": "Reuters / The Register",
+      "sourceEmoji": "📰",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Atlassian Cuts 10% of Workforce (~1,600 Jobs) to 'Pivot to AI'",
+      "desc": "Another week, another AI-motivated layoff. Atlassian joins Meta, Oracle (20-30K), and Amazon (16K) in the growing list of companies slashing headcount in the name of AI efficiency. CEO said the cuts will fund AI and enterprise sales investments. Departing employees get 16 weeks pay plus a week per year of service -- but lose Slack access within 12 hours.",
+      "time": "3 min read",
+      "url": "https://www.reuters.com/technology/atlassian-lay-off-about-1600-people-pivot-ai-2026-03-11/"
+    }
+  ],
+  "watchingStories": [
+    {
+      "emoji": "🏭",
+      "title": "GTC Week: The AI Infrastructure Arms Race Enters a New Phase",
+      "desc": "Nvidia GTC 2026 kicks off today and the announcements are stacking up: NemoClaw for enterprise agents, Vera Rubin with 10x cheaper inference, N1 ARM laptop chips, and Groq-powered inference racks. Microsoft, AWS, Google Cloud, and CoreWeave are all lining up as launch partners. Add Amazon's Cerebras deal and Tesla's Terafab, and you've got every major player racing to control the full AI stack -- from chip fab to agent deployment.",
+      "sources": ["Nvidia", "TechCrunch", "Bloomberg", "WSJ", "Tom's Hardware"]
+    },
+    {
+      "emoji": "📉",
+      "title": "The Great AI Layoff Wave: Tech Giants Are Cutting in the Name of Efficiency",
+      "desc": "Meta (20%, ~16K jobs), Oracle (20-30K), Amazon (16K), Atlassian (10%, 1,600), and countless smaller companies -- the layoff wave keeps growing, and 'AI efficiency' is the universal justification. But Sam Altman says many of these are 'AI-washing,' using AI as cover for pandemic over-hiring. Either way, the human cost is mounting. Adobe's CEO departure after 18 years adds a leadership dimension to the disruption story.",
+      "sources": ["Reuters", "Forbes", "TechCrunch", "The Register"]
+    },
+    {
+      "emoji": "🫠",
+      "title": "Meta's AI Strategy Is Unraveling on Multiple Fronts",
+      "desc": "The numbers paint a grim picture: stock down 23%, Avocado model delayed after underperforming Gemini 3.0, up to 20% workforce cuts planned, and executives exploring licensing a competitor's AI model. Meta bet big on proprietary AI and it's not working -- Llama models consistently trail OpenAI and Anthropic. The company that spent tens of billions on AI infrastructure is now considering renting intelligence from Google. Zuckerberg's biggest test since the metaverse pivot.",
+      "sources": ["NYT", "Reuters", "Forbes", "TechCrunch"]
+    },
+    {
+      "emoji": "🩺",
+      "title": "The AI Health Wars Are Officially On",
+      "desc": "Microsoft launched Copilot Health (50K+ hospitals, 50M daily health queries), joining OpenAI's ChatGPT Health and Anthropic's Claude for Healthcare. Every major AI company now has a dedicated health product. Microsoft's framing of this as a path to 'medical superintelligence' is provocative, but the real question is whether patients and doctors will trust AI chatbots with their most sensitive data. HIPAA compliance is table stakes -- consumer trust is the real barrier.",
+      "sources": ["Fortune", "Microsoft AI Blog", "TNW", "WSJ"]
+    }
+  ],
+  "developingItems": null
+}

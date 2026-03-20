@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AFAIN — Another F*cking AI Newsletter</title>
+<meta name="description" content="The only AI newsletter worth reading. Curated daily picks from the best podcasts, videos, news, and research — so you don't have to scroll through everything.">
+<meta property="og:title" content="AFAIN — Another F*cking AI Newsletter">
+<meta property="og:description" content="The only AI newsletter worth reading. Curated daily picks from the best podcasts, videos, news, and research.">
+<meta property="og:type" content="website">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,600,700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="header__logo">
+      <!-- AFAIN Logo SVG -->
+      <svg class="header__logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AFAIN logo">
+        <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M10 22L16 8L22 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 18H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="24" cy="8" r="3" fill="currentColor" opacity="0.6"/>
+      </svg>
+      <span class="header__logo-text">AFAIN</span>
+    </a>
+
+    <div class="header__actions">
+      <a href="./archive.html" class="header__nav-link">Archive</a>
+      <button class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+      <a href="#signup" class="header__subscribe-link">Subscribe — it's free</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="signup">
+  <div class="container">
+    <div class="fade-up">
+      <span class="hero__badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        Weekly AI Digest
+      </span>
+    </div>
+
+    <h1 class="hero__title fade-up">
+      Another F*cking <span class="hero__title-accent">AI</span> <span class="hero__title-warm">Newsletter.</span>
+    </h1>
+
+    <p class="hero__subtitle fade-up">
+      We read every AI podcast, watch every video, and scan every headline — so you don't have to. One curated digest. Zero noise. Delivered weekly.
+    </p>
+
+    <form class="signup-form fade-up" onsubmit="handleSignup(event)">
+      <input type="email" class="signup-form__input" placeholder="your@email.com" required aria-label="Email address">
+      <button type="submit" class="signup-form__btn">Subscribe</button>
+    </form>
+
+    <p class="signup-form__disclaimer fade-up">Free. Weekly. No spam. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<!-- ===== CONTENT HUB ===== -->
+<section class="section" id="content">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section__badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+        Content Hub
+      </span>
+      <h2 class="section__title">Wednesday, March 11.</h2>
+      <p class="section__subtitle">
+        Hand-picked from dozens of podcasts, channels, and feeds. Only the stuff that actually matters.
+      </p>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="tabs fade-up" role="tablist">
+      <button class="tab tab--active" role="tab" data-filter="all" aria-selected="true">All</button>
+      <button class="tab" role="tab" data-filter="podcast" aria-selected="false">
+        <svg class="tab__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+        Podcasts
+      </button>
+      <button class="tab" role="tab" data-filter="video" aria-selected="false">
+        <svg class="tab__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        Videos
+      </button>
+      <button class="tab" role="tab" data-filter="news" aria-selected="false">
+        <svg class="tab__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        News
+      </button>
+      <button class="tab" role="tab" data-filter="tool" aria-selected="false">
+        <svg class="tab__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        Tools
+      </button>
+      <button class="tab" role="tab" data-filter="research" aria-selected="false">
+        <svg class="tab__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        Research
+      </button>
+    </div>
+
+    <!-- Card Grid -->
+    <div class="card-grid" id="cardGrid">
+      <!-- Cards injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHAT'S DEVELOPING (10 AM UPDATE) ===== -->
+<section class="section developing-section" id="developingSection" style="display:none;">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section__badge section__badge--developing">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        What's Developing
+      </span>
+      <h2 class="section__title">Since this morning.</h2>
+      <p class="section__subtitle">
+        Stories that broke or evolved after our morning edition went live.
+      </p>
+    </div>
+    <div class="card-grid developing-grid fade-up">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== STORIES WE'RE WATCHING ===== -->
+<section class="section watching-section">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section__badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        Stories We're Watching
+      </span>
+      <h2 class="section__title">Developing stories.</h2>
+      <p class="section__subtitle">
+        The threads worth following. We'll keep tracking these so you don't have to.
+      </p>
+    </div>
+
+    <div class="watching-grid fade-up" id="watchingGrid">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="section">
+  <div class="container container--narrow">
+    <div class="fade-up" style="text-align: center; margin-bottom: var(--space-10);">
+      <span class="section__badge" style="justify-content: center; display: flex;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        What You Get
+      </span>
+      <h2 class="section__title" style="margin-inline: auto;">What you get every week.</h2>
+    </div>
+
+    <div class="features-grid fade-up">
+      <div class="feature-card">
+        <svg class="feature-card__icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 36V18C6 8.06 14.06 4 24 4s18 4.06 18 14v18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <rect x="36" y="28" width="8" height="10" rx="2" stroke="currentColor" stroke-width="3"/>
+          <rect x="4" y="28" width="8" height="10" rx="2" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <h3 class="feature-card__title">Top Podcast Episodes</h3>
+        <p class="feature-card__desc">The best clips and episodes from AI Daily Brief, Latent Space, No Priors, My First Million, and more.</p>
+      </div>
+
+      <div class="feature-card">
+        <svg class="feature-card__icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="8" width="30" height="24" rx="3" stroke="currentColor" stroke-width="3"/>
+          <polygon points="18,15 28,20 18,25" fill="currentColor" opacity="0.5"/>
+          <path d="M38 16L44 12V36L38 32" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3 class="feature-card__title">Viral AI Videos</h3>
+        <p class="feature-card__desc">From Fireship to AI Explained — the videos everyone is talking about, without the clickbait.</p>
+      </div>
+
+      <div class="feature-card">
+        <svg class="feature-card__icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 38L16 26L24 32L32 16L40 22" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="40" cy="12" r="4" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <h3 class="feature-card__title">News That Matters</h3>
+        <p class="feature-card__desc">Funding rounds, product launches, research breakthroughs, and regulatory moves — curated, not aggregated.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA SECTION ===== -->
+<section class="cta-section">
+  <div class="container">
+    <h2 class="cta-section__title fade-up">Stop missing the good stuff.</h2>
+    <p class="cta-section__subtitle fade-up">Join thousands of AI builders, researchers, and enthusiasts who get the signal without the noise.</p>
+    <form class="signup-form fade-up" onsubmit="handleSignup(event)" style="margin-bottom: var(--space-4);">
+      <input type="email" class="signup-form__input" placeholder="your@email.com" required aria-label="Email address">
+      <button type="submit" class="signup-form__btn">Subscribe</button>
+    </form>
+    <p class="signup-form__disclaimer fade-up">Free. Weekly. No spam. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#" class="footer__brand">
+      <svg class="footer__brand-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M10 22L16 8L22 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 18H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="24" cy="8" r="3" fill="currentColor" opacity="0.6"/>
+      </svg>
+      <span class="footer__brand-name">AFAIN</span>
+    </a>
+    <div class="footer__meta">
+      <span>&copy; 2026 AFAIN. Curated with care (and caffeine).</span>
+      <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+    </div>
+  </div>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>

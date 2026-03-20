@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archive — AFAIN</title>
+<meta name="description" content="Browse past editions of Another F*cking AI Newsletter. Searchable archive of curated AI content.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,600,700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="./" class="header__logo">
+      <svg class="header__logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AFAIN logo">
+        <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M10 22L16 8L22 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 18H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="24" cy="8" r="3" fill="currentColor" opacity="0.6"/>
+      </svg>
+      <span class="header__logo-text">AFAIN</span>
+    </a>
+
+    <div class="header__actions">
+      <a href="./" class="header__nav-link">Today</a>
+      <button class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+      <a href="./#signup" class="header__subscribe-link">Subscribe — it's free</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== ARCHIVE CONTENT ===== -->
+<section class="section archive-page" style="padding-top: clamp(var(--space-12), 8vw, var(--space-20));">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section__badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 8v13H3V8M1 3h22v5H1zM10 12h4"/></svg>
+        Archive
+      </span>
+      <h2 class="section__title">Past editions.</h2>
+      <p class="section__subtitle">
+        Every daily digest, preserved and searchable. Click any edition to browse its full content.
+      </p>
+    </div>
+
+    <!-- Search -->
+    <div class="archive-search fade-up">
+      <div class="archive-search__wrapper">
+        <svg class="archive-search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="archiveSearch" class="archive-search__input" placeholder="Search editions by topic, source, or keyword..." aria-label="Search archive">
+      </div>
+    </div>
+
+    <!-- Editions List -->
+    <div class="archive-list fade-up" id="archiveList">
+      <div class="archive-loading">Loading editions...</div>
+    </div>
+
+    <!-- Edition Detail (shown when clicking an edition) -->
+    <div class="archive-detail" id="archiveDetail" style="display:none;">
+      <button class="archive-detail__back" id="archiveBack">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Back to all editions
+      </button>
+      <h3 class="archive-detail__date" id="archiveDetailDate"></h3>
+      <div class="archive-detail__stats" id="archiveDetailStats"></div>
+
+      <!-- Filter tabs for detail view -->
+      <div class="tabs archive-detail__tabs" role="tablist" id="archiveDetailTabs">
+        <button class="tab tab--active" role="tab" data-filter="all" aria-selected="true">All</button>
+        <button class="tab" role="tab" data-filter="news" aria-selected="false">News</button>
+        <button class="tab" role="tab" data-filter="podcast" aria-selected="false">Podcasts</button>
+        <button class="tab" role="tab" data-filter="video" aria-selected="false">Videos</button>
+        <button class="tab" role="tab" data-filter="tool" aria-selected="false">Tools</button>
+        <button class="tab" role="tab" data-filter="research" aria-selected="false">Research</button>
+      </div>
+
+      <div class="card-grid" id="archiveDetailGrid">
+        <!-- Cards injected by JS -->
+      </div>
+
+      <!-- Watching stories for this edition -->
+      <div class="archive-detail__watching" id="archiveDetailWatching" style="display:none;">
+        <h3 class="archive-detail__watching-title">Stories We Were Watching</h3>
+        <div class="watching-grid" id="archiveDetailWatchingGrid"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="./" class="footer__brand">
+      <svg class="footer__brand-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M10 22L16 8L22 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 18H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="24" cy="8" r="3" fill="currentColor" opacity="0.6"/>
+      </svg>
+      <span class="footer__brand-name">AFAIN</span>
+    </a>
+    <div class="footer__meta">
+      <span>&copy; 2026 AFAIN. Curated with care (and caffeine).</span>
+      <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+    </div>
+  </div>
+</footer>
+
+<script src="./archive.js"></script>
+</body>
+</html>

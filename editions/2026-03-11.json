@@ -1,0 +1,176 @@
+{
+  "date": "2026-03-11",
+  "dateLabel": "Wednesday, March 11",
+  "contentItems": [
+    {
+      "type": "news",
+      "source": "Anthropic",
+      "sourceEmoji": "🔬",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Anthropic Launches 'The Anthropic Institute' Think Tank",
+      "desc": "Co-founder Jack Clark moves to Head of Public Benefit to lead a new institute studying AI's impact on jobs, economies, and the rule of law. Recruits include a former Google DeepMind director and a UVA economics professor. Comes one day after suing the Pentagon over its 'supply chain risk' blacklist.",
+      "time": "5 min read",
+      "url": "https://www.anthropic.com/news/the-anthropic-institute"
+    },
+    {
+      "type": "news",
+      "source": "Reuters",
+      "sourceEmoji": "📰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Meta Unveils 4 Custom AI Chips — Plans to Ship Every 6 Months",
+      "desc": "Meta announced MTIA 300, 400, 450, and 500 — four in-house chip generations in two years. MTIA 300 is already in production. The chips target ranking, recommendations, and GenAI inference, built on open standards like PyTorch and vLLM.",
+      "time": "4 min read",
+      "url": "https://www.reuters.com/world/asia-pacific/meta-unveils-plans-batch-in-house-ai-chips-2026-03-11/"
+    },
+    {
+      "type": "news",
+      "source": "NBC News",
+      "sourceEmoji": "📰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "US Military Using AI to Help Plan Iran Airstrikes",
+      "desc": "Palantir's software — partially powered by Anthropic's Claude — is being used to identify targets in Iran. CENTCOM's Admiral Brad Cooper confirmed AI tools are 'transforming processes that take hours into seconds.' Lawmakers are calling for oversight.",
+      "time": "8 min read",
+      "url": "https://www.nbcnews.com/tech/tech-news/us-military-using-ai-help-plan-iran-air-attacks-sources-say-lawmakers-rcna262150"
+    },
+    {
+      "type": "news",
+      "source": "24/7 Wall St.",
+      "sourceEmoji": "📈",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Oracle's Earnings Just Answered the Biggest AI Question on Wall Street",
+      "desc": "Q3 revenue hit $17.2B with cloud infrastructure up 84% YoY. Remaining performance obligations: $553 billion, up 325%. The 'AI spending is unsustainable' narrative is dead. ORCL up 10%, NVDA and CoreWeave caught a bid.",
+      "time": "5 min read",
+      "url": "https://247wallst.com/investing/2026/03/11/oracle-can-self-fund-ai-capex-without-hitting-credit-markets-dcla-says/"
+    },
+    {
+      "type": "podcast",
+      "source": "AI Operators",
+      "sourceEmoji": "🎙️",
+      "badge": "deep-dive",
+      "badgeLabel": "Deep Dive",
+      "title": "The Reality of 'AI Operating Systems' — Live Show March 11",
+      "desc": "Dave and Matt are joined by Amber and Jo to break down deploying autonomous farm robots in regional WA, building AI agencies that parse SOPs to self-correct, and why change management is the biggest bottleneck to real AI integration.",
+      "time": "73 min",
+      "url": "https://www.youtube.com/watch?v=zPDHglngQPc"
+    },
+    {
+      "type": "podcast",
+      "source": "TWIML AI",
+      "sourceEmoji": "🎙️",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "Sebastian Raschka on AI Trends 2026: Reasoning, Agents, and Scaling",
+      "desc": "The independent LLM researcher breaks down why the field shifted from raw scaling to reasoning-focused post-training, where multi-agent systems actually add value, and why MoE architectures and long-context models are reshaping everything.",
+      "time": "68 min",
+      "url": "https://www.youtube.com/watch?v=f9jwTSfIPuM"
+    },
+    {
+      "type": "podcast",
+      "source": "Making AI Possible",
+      "sourceEmoji": "🚀",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "Out of This World: AI and Autonomy at NASA's JPL",
+      "desc": "Caltech's podcast talks to Issa Nesnas from NASA's Jet Propulsion Lab about how computer vision works on Mars, making decisions with limited compute, and what 'autonomy assurance' means when one error ends a $2B mission.",
+      "time": "36 min",
+      "url": "https://www.youtube.com/watch?v=pxMBSsq9uFY"
+    },
+    {
+      "type": "video",
+      "source": "Rick Beato",
+      "sourceEmoji": "📺",
+      "badge": "viral",
+      "badgeLabel": "Viral",
+      "title": "How AI Will Fail Like The Music Industry — Rick Beato Live",
+      "desc": "378K views in one day. The legendary music producer and 5.5M-subscriber YouTuber goes off on why AI is repeating every mistake the music industry made — hubris, ignoring creators, and destroying the thing that makes it valuable. Contrarian, passionate, and already everywhere.",
+      "time": "Live stream",
+      "url": "https://www.youtube.com/live/YTLnnoZPALI"
+    },
+    {
+      "type": "video",
+      "source": "All-In Podcast",
+      "sourceEmoji": "📺",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "'They're Opening the Stock Market to Everyone' — AI Trading Bots & Autonomous Hedge Funds",
+      "desc": "75K views in 21 hours. Friedberg, Chamath, Sacks, and JCal break down the rise of AI-powered trading bots, autonomous hedge funds, and what happens when retail investors get access to the same tools as quant firms. Starts at 8:16.",
+      "time": "62 min",
+      "url": "https://www.youtube.com/watch?v=el6ObB60Fb4"
+    },
+    {
+      "type": "video",
+      "source": "Fireship",
+      "sourceEmoji": "📺",
+      "badge": "must-watch",
+      "badgeLabel": "Must Watch",
+      "title": "The Greatest Unsolved Problem in Computer Science",
+      "desc": "417K views in two days. Fireship's signature fast-paced breakdown of P vs NP — the problem that underpins encryption, AI optimization, and whether machines can verify solutions faster than they can find them. 12 minutes, zero filler.",
+      "time": "12 min",
+      "url": "https://www.youtube.com/watch?v=x36UmiSiEzc"
+    },
+    {
+      "type": "tool",
+      "source": "Microsoft",
+      "sourceEmoji": "🛠️",
+      "badge": "milestone",
+      "badgeLabel": "Milestone",
+      "title": "Dragon Copilot Becomes a Clinical AI Platform at HIMSS 2026",
+      "desc": "100K+ clinicians now use Dragon Copilot daily. New: integration with Microsoft 365, an 'app store' for clinical AI (Optum, Regard, Canary Speech), nurse-specific workflows, radiologist tools, and support for 58 languages. This is the OS play for healthcare AI.",
+      "time": "7 min read",
+      "url": "https://www.microsoft.com/en-us/industry/blog/healthcare/2026/03/05/unify-simplify-scale-microsoft-dragon-copilot-meets-the-moment-at-himss-2026/"
+    },
+    {
+      "type": "tool",
+      "source": "Criteo / OpenAI",
+      "sourceEmoji": "💰",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Ads Are Officially Inside ChatGPT — Criteo Is First Partner",
+      "desc": "Criteo is the first ad tech company to integrate with OpenAI's advertising pilot in ChatGPT Free and Go tiers. Early data: users referred from LLMs convert at 1.5x the rate of other channels. The era of AI-native advertising has begun.",
+      "time": "4 min read",
+      "url": "https://www.criteo.com/news/press-releases/2026/03/criteo-joins-openai-advertising-pilot-in-chatgpt/"
+    },
+    {
+      "type": "research",
+      "source": "Epic / HIMSS 2026",
+      "sourceEmoji": "🏥",
+      "badge": "paper",
+      "badgeLabel": "Report",
+      "title": "85% of Epic Customers Now Use AI — HIMSS 2026 Results",
+      "desc": "Epic shared real-world outcomes from its AI rollout: cost reductions, improved care metrics, and patient-facing AI features. The shift from 'pilot' to 'production' in healthcare AI is officially here.",
+      "time": "6 min read",
+      "url": "https://www.epic.com/epic/post/real-results-right-now-how-epic-ai-is-reducing-costs-improving-care-and-helping-patients/"
+    }
+  ],
+  "watchingStories": [
+    {
+      "emoji": "⚖️",
+      "title": "Anthropic vs. The Pentagon",
+      "desc": "Anthropic sued the DoD for blacklisting it as a 'supply chain risk' after refusing to remove AI guardrails. Microsoft publicly backed Anthropic. Meanwhile, the military is actively using Anthropic's Claude via Palantir for strike planning in Iran. The irony is thick.",
+      "sources": ["The Verge", "NBC News"]
+    },
+    {
+      "emoji": "🎯",
+      "title": "AI in Warfare Is No Longer Theoretical",
+      "desc": "CENTCOM confirmed AI tools are being used for target identification in Iran. Fake AI-generated war videos are going viral with millions of views. X pulled monetization for unlabeled AI war footage. The intersection of AI, misinformation, and kinetic warfare is accelerating.",
+      "sources": ["NBC News", "CNN", "BBC"]
+    },
+    {
+      "emoji": "🔩",
+      "title": "The Custom Chip Arms Race",
+      "desc": "Meta dropped a 4-chip roadmap shipping every 6 months. Oracle proved AI infrastructure demand is real ($553B backlog). Meanwhile Meta also signed a multi-billion deal to rent Google's TPUs. Everyone is building their own silicon AND buying everyone else's.",
+      "sources": ["Reuters", "Meta AI Blog"]
+    },
+    {
+      "emoji": "💊",
+      "title": "Healthcare AI Hits Production Scale",
+      "desc": "HIMSS 2026 was dominated by agentic AI — autonomous robots navigating hospital corridors, Dragon Copilot becoming a clinical OS, and 85% of Epic customers now running AI in production. Healthcare went from 'pilot' to 'platform' seemingly overnight.",
+      "sources": ["Microsoft", "Epic", "HIT Consultant"]
+    }
+  ],
+  "developingItems": null
+}

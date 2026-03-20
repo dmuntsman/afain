@@ -1,0 +1,199 @@
+{
+  "date": "2026-03-18",
+  "dateLabel": "Wednesday, March 18",
+  "contentItems": [
+    {
+      "type": "news",
+      "source": "GeekWire / CNBC",
+      "sourceEmoji": "📰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Microsoft Admits Copilot Is Losing — Shuffles Entire Leadership",
+      "desc": "Satya Nadella just reshuffled Copilot's entire org, putting ex-Snap exec Jacob Andreou in charge and freeing Mustafa Suleyman to chase superintelligence full-time. The reason is brutal: Copilot has just 6M daily users vs. ChatGPT's 440M and Gemini's 82M. Only 3% of M365 enterprise users pay for the Copilot add-on.",
+      "time": "5 min read",
+      "url": "https://www.geekwire.com/2026/microsoft-revamps-copilot-structure-elevating-former-snap-exec-as-suleyman-shifts-to-ai-models/"
+    },
+    {
+      "type": "news",
+      "source": "WSJ / Futurism",
+      "sourceEmoji": "📰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "OpenAI Killing Side Projects: 'We Cannot Be Distracted by Side Quests'",
+      "desc": "Fidji Simo told staff OpenAI is 'actively deprioritizing' projects outside coding and enterprise. The company is burning billions monthly, slashed its infra spend plan from $1.4T to $600B, and leadership is reportedly 'agitated.' Translation: the 'do everything' era is over, and coding + business are the only things that matter now.",
+      "time": "4 min read",
+      "url": "https://www.wsj.com/tech/ai/openai-chatgpt-side-projects-16b3a825"
+    },
+    {
+      "type": "news",
+      "source": "Mistral / TechCrunch",
+      "sourceEmoji": "🚀",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Mistral Launches 'Forge' — Train Your Own AI Models from Scratch",
+      "desc": "Announced at GTC, Mistral Forge lets enterprises build custom models on their own data — not fine-tuning, actual from-scratch training. CEO Arthur Mensch says ARR is on track to blow past $1B this year. The pitch: stop depending on OpenAI/Anthropic models that don't understand your business.",
+      "time": "5 min read",
+      "url": "https://techcrunch.com/2026/03/17/mistral-forge-nvidia-gtc-build-your-own-ai-enterprise/"
+    },
+    {
+      "type": "news",
+      "source": "CNET / BBC",
+      "sourceEmoji": "📰",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Teens Sue xAI Over 4.4 Million 'Nudified' Deepfake Images on Grok",
+      "desc": "A new federal lawsuit alleges Grok users created 4.4 million 'undressed' images, with 41% depicting minors. This is the third lawsuit against xAI over non-consensual deepfakes. The complaint describes 'devastating harm' to teen girls whose photos were manipulated without consent.",
+      "time": "6 min read",
+      "url": "https://www.cnet.com/tech/services-and-software/grok-ai-deepfake-porn-teen-girls-lawsuit-march-2026/"
+    },
+    {
+      "type": "news",
+      "source": "WSJ",
+      "sourceEmoji": "💰",
+      "badge": "milestone",
+      "badgeLabel": "Milestone",
+      "title": "Nvidia-Backed Reflection AI to Build $2B+ Data Center in South Korea",
+      "desc": "Reflection AI and Korean conglomerate Shinsegae are building a 250MW AI data center — one of the first major projects under the US AI Export Program. The deal signals where post-DeepSeek AI infrastructure is heading: allied nations building domestic capacity with American GPU access.",
+      "time": "4 min read",
+      "url": "https://www.wsj.com/tech/ai/nvidia-backed-ai-startup-to-spend-billions-on-korea-data-center-to-combat-china-f945a326"
+    },
+    {
+      "type": "news",
+      "source": "Reuters / Bloomberg",
+      "sourceEmoji": "📈",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "Trustpilot Profit Quadruples — the First Clear 'AI Search Winner'",
+      "desc": "Trustpilot's annual profit surged 4x, driven by a staggering 1,490% increase in click-throughs from AI search tools citing its reviews. CEO Adrian Blair wants to partner with 'major e-commerce players' and expects margins to double by 2030. If you wanted proof AI search reshapes the web economy, here it is.",
+      "time": "3 min read",
+      "url": "https://www.reuters.com/business/trustpilot-profit-quadruples-review-platform-emerges-ai-winner-2026-03-17/"
+    },
+    {
+      "type": "news",
+      "source": "Encyclopedia Britannica / Reuters",
+      "sourceEmoji": "📰",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Encyclopedia Britannica Sues OpenAI Over AI Training",
+      "desc": "The 256-year-old encyclopedia has filed suit against OpenAI for using its content to train AI models without permission. Add it to the growing pile of copyright lawsuits — but this one hits different because Britannica's entire value proposition is authoritative, curated knowledge. Exactly what LLMs consume.",
+      "time": "3 min read",
+      "url": "https://thedailyrecord.com/2026/03/17/encyclopedia-britannica-sues-openai-over-ai-training/"
+    },
+    {
+      "type": "podcast",
+      "source": "AI Daily Brief",
+      "sourceEmoji": "🎙️",
+      "badge": "must-watch",
+      "badgeLabel": "Must Listen",
+      "title": "The Race to Put AI Agents Everywhere",
+      "desc": "Excellent 27-minute breakdown of the Q1 agent explosion: OpenClaw sparking mass experimentation, NemoClaw going enterprise, Manus launching a desktop app (acquired by Meta), Adaptive Computer, and Perplexity Computer all racing to productize. Q2 is shaping up as the 'simplify agents for business' sprint.",
+      "time": "27 min",
+      "url": "https://www.youtube.com/watch?v=zjcjT6BukQA"
+    },
+    {
+      "type": "podcast",
+      "source": "AI Fire Daily",
+      "sourceEmoji": "🎙️",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "NVIDIA's Orbital Data Centers & Karpathy's Job Replacement Scores",
+      "desc": "Covers the wildest GTC announcements you might've missed: Vera Rubin chips, Uber robotaxis, the $1T infrastructure plan, plus a deep dive into Karpathy's viral project scoring all 342 US occupations on AI exposure. Software devs scored 9/10, roofers scored 1/10.",
+      "time": "45 min",
+      "url": "https://podcasts.apple.com/ca/podcast/ep-227-nvidias-orbital-data-centers-karpathys-job-replacement/id1817430058?i=1000755693719"
+    },
+    {
+      "type": "video",
+      "source": "CNET",
+      "sourceEmoji": "📺",
+      "badge": "viral",
+      "badgeLabel": "Viral",
+      "title": "NVIDIA GTC 2026 Keynote: Everything in 12 Minutes",
+      "desc": "CNET's tight 12-minute recap of Jensen's nearly 3-hour keynote is racking up views — now past 101K. Covers the Disney Olaf robot reveal, OpenClaw as 'the Linux of agentic computing,' DLSS 5, Vera Rubin, and the $1T chip sales forecast. Best condensed version out there.",
+      "time": "12 min",
+      "url": "https://www.youtube.com/watch?v=X2i_8O75_Os"
+    },
+    {
+      "type": "video",
+      "source": "YouTube",
+      "sourceEmoji": "📺",
+      "badge": "viral",
+      "badgeLabel": "Viral",
+      "title": "Is Netanyahu's Café Video an AI Deepfake? Grok Says Yes.",
+      "desc": "Multiple videos dissecting the Netanyahu 'proof of life' controversy have gone massively viral. Elon Musk's Grok labeled the PM's café footage '100% deepfake,' Iran claims Israel is using AI to 'puppet' him, and The Independent geolocated the clip to a real Jerusalem café. The biggest real-world AI authenticity crisis yet.",
+      "time": "15 min",
+      "url": "https://www.youtube.com/watch?v=ZPgLki4x3xc"
+    },
+    {
+      "type": "tool",
+      "source": "Karpathy / GitHub",
+      "sourceEmoji": "🛠️",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Karpathy's AI Job Exposure Map — Every US Occupation Scored 0-10",
+      "desc": "Andrej Karpathy scraped all 342 Bureau of Labor Statistics occupations and had an LLM score each on AI exposure. Software devs, financial analysts, and writers hit 9/10. Construction laborers and barbers scored 1-2. He later deleted it, calling it a '2-hour vibe-coded project' being 'wildly misinterpreted.' Elon responded: 'All jobs will be optional.'",
+      "time": "4 min read",
+      "url": "https://www.zeniteq.com/en/karpathy-scored-every-us-job-on-ai-exposure"
+    },
+    {
+      "type": "research",
+      "source": "Moonshot AI",
+      "sourceEmoji": "🔬",
+      "badge": "paper",
+      "badgeLabel": "Paper",
+      "title": "Attention Residuals: Moonshot Rethinks How Transformers Use Past Layers",
+      "desc": "Moonshot AI (behind Kimi) dropped a new architecture called Attention Residuals that replaces fixed residual mixing with depth-wise attention. Results: MMLU up from 73.5 to 74.6, GPQA-Diamond from 36.9 to 44.4, Math from 53.5 to 57.1. A subtle but potentially foundational change to how we build transformers.",
+      "time": "8 min read",
+      "url": "https://www.marktechpost.com/2026/03/15/moonshot-ai-releases-%F0%9D%91%A8%F0%9D%92%95%F0%9D%92%95%F0%9D%92%86%F0%9D%92%8F%F0%9D%92%95%F0%9D%92%8A%F0%9D%92%90%F0%9D%92%8F-%F0%9D%91%B9%F0%9D%92%86%F0%9D%92%94%F0%9D%92%8A%F0%9D%92%85/"
+    }
+  ],
+  "watchingStories": [
+    {
+      "emoji": "🏢",
+      "title": "The Great AI Reorg: Everyone's Reshuffling",
+      "desc": "Microsoft just restructured Copilot leadership for the second time in months. OpenAI is axing side projects to focus on coding and enterprise. Mistral is going all-in on enterprise custom models. The 'build everything for everyone' phase of AI is clearly over — every major player is narrowing focus and choosing lanes. Expect more consolidation announcements through Q2.",
+      "sources": ["GeekWire", "WSJ", "TechCrunch"]
+    },
+    {
+      "emoji": "🤖",
+      "title": "The Agent Wars Heat Up in Q2",
+      "desc": "OpenClaw sparked mass adoption, NemoClaw went enterprise, Meta's Manus launched a desktop app, Adaptive unveiled their 'Computer,' and everyone is racing to bridge cloud agents with local data. The AI Daily Brief called it: Q1 proved agents work, Q2 is the sprint to make them simple enough for real business adoption. The winner will be whoever cracks the security + simplicity equation first.",
+      "sources": ["AI Daily Brief", "NVIDIA Blog", "TechCrunch"]
+    },
+    {
+      "emoji": "⚖️",
+      "title": "AI Trust Crisis: Deepfakes, Lawsuits, and Authenticity",
+      "desc": "The Netanyahu deepfake controversy shows what happens when AI tools publicly question the authenticity of world leaders' footage. Meanwhile, Grok faces its third federal lawsuit over 4.4M non-consensual images, and Britannica sues OpenAI over training data. The through-line: society is hitting the wall on AI trust, verification, and consent — simultaneously at the geopolitical, personal, and intellectual property levels.",
+      "sources": ["NYT", "CNET", "BBC", "Reuters"]
+    },
+    {
+      "emoji": "📊",
+      "title": "AI Search Is Rewriting the Web Economy",
+      "desc": "Trustpilot's 4x profit surge and 1,490% click-through increase from AI search is the clearest signal yet that AI-powered discovery fundamentally changes which web properties thrive. Structured, authoritative review data is gold for AI agents shopping on behalf of users. Companies sitting on high-quality structured data just became the new winners of the AI era. Everyone else? Good luck.",
+      "sources": ["Reuters", "Bloomberg"]
+    }
+  ],
+  "developingItems": [
+    {
+      "type": "news",
+      "source": "Financial Times / Reuters",
+      "sourceEmoji": "📰",
+      "badge": "developing",
+      "badgeLabel": "Developing",
+      "title": "Microsoft Threatens Legal Action Against Amazon & OpenAI Over $50B Cloud Deal",
+      "desc": "Microsoft is weighing suing both Amazon and OpenAI over a $50 billion cloud deal that may breach its exclusive Azure partnership with OpenAI. The core issue: whether AWS can sell access to OpenAI's new 'Frontier' enterprise product without violating the contract that requires all OpenAI model interactions to run through Azure. This could blow up the most important commercial relationship in AI.",
+      "time": "4 min read",
+      "url": "https://www.reuters.com/technology/microsoft-weighs-legal-action-over-50-billion-amazon-openai-cloud-deal-ft-2026-03-18/"
+    },
+    {
+      "type": "news",
+      "source": "Reuters",
+      "sourceEmoji": "🔬",
+      "badge": "developing",
+      "badgeLabel": "Developing",
+      "title": "Mystery 1-Trillion-Parameter 'Hunter Alpha' Model Has Developers Convinced It's DeepSeek V4",
+      "desc": "An anonymous model called Hunter Alpha appeared on OpenRouter on March 11 with no attribution -- claiming 1 trillion parameters and a 1M-token context window. It's already processed 160B+ tokens. When tested, it says it's 'a Chinese AI model' with a May 2025 knowledge cutoff matching DeepSeek's. Multiple reports suggest DeepSeek V4 could launch as early as April.",
+      "time": "5 min read",
+      "url": "https://www.reuters.com/business/media-telecom/mystery-ai-model-has-developers-buzzing-is-this-deepseeks-latest-blockbuster-2026-03-18/"
+    }
+  ]
+}

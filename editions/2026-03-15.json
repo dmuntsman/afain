@@ -1,0 +1,199 @@
+{
+  "date": "2026-03-15",
+  "dateLabel": "Sunday, March 15",
+  "contentItems": [
+    {
+      "type": "news",
+      "source": "Fortune / Morgan Stanley",
+      "sourceEmoji": "📈",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Morgan Stanley Warns a 'Shocking' AI Breakthrough Is Imminent",
+      "desc": "In a sweeping new report, Morgan Stanley says a transformative AI leap is coming in H1 2026 — and most of the world isn't ready. GPT-5.4 'Thinking' already scores 83% on GDPVal (human expert level), and the bank projects $3 trillion in AI infrastructure investment by 2028. They're also flagging a 9-18 gigawatt U.S. power shortfall. The message to investors: brace for impact.",
+      "time": "6 min read",
+      "url": "https://fortune.com/2026/03/13/elon-musk-morgan-stanley-ai-leap-2026/"
+    },
+    {
+      "type": "news",
+      "source": "Reuters / Axios",
+      "sourceEmoji": "📰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Musk's Tesla Terafab: AI Chip Factory Launching in 7 Days",
+      "desc": "Elon Musk announced Tesla's 'Terafab' project — a massive AI chip fabrication facility with 10 modules, each capable of producing 100,000 chips per month. The new AI5 chip is slated for mass production by mid-2027. This isn't just a chip play — it's Musk positioning Tesla as a vertically integrated AI infrastructure company.",
+      "time": "4 min read",
+      "url": "https://www.reuters.com/business/ex-meta-ai-chief-yann-lecuns-ami-raises-103-billion-alternative-ai-approach-2026-03-10/"
+    },
+    {
+      "type": "news",
+      "source": "NYT / Fortune / Axios",
+      "sourceEmoji": "📰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Anthropic Sues the Pentagon Over 'Supply Chain Risk' Label",
+      "desc": "Anthropic filed two federal lawsuits against the Pentagon after being designated a 'supply chain risk' — a label typically reserved for foreign adversaries. The dispute erupted after Anthropic refused to let Claude be used for mass surveillance or autonomous weapons. Trump posted on Truth Social urging agencies to drop Anthropic. Hundreds of millions in contracts are at stake.",
+      "time": "7 min read",
+      "url": "https://www.axios.com/2026/03/09/anthropic-sues-pentagon-supply-chain-risk-label"
+    },
+    {
+      "type": "news",
+      "source": "Fortune / TechCrunch",
+      "sourceEmoji": "🚀",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "OpenClaw Mania Hits China: 1,000 People Lined Up at Tencent HQ",
+      "desc": "The open-source AI agent framework has gone absolutely viral in China. Over 1,000 people queued at Tencent's headquarters, a 'raise a lobster' AI pet phenomenon is sweeping the country, and the Chinese government has issued security warnings. OpenClaw now has 310K+ GitHub stars and is fueling a gold rush among tech companies racing to build agent platforms.",
+      "time": "5 min read",
+      "url": "https://fortune.com/2026/03/14/openclaw-china-craze-tencent-ai-agents/"
+    },
+    {
+      "type": "news",
+      "source": "TechCrunch / WSJ / Reuters",
+      "sourceEmoji": "💰",
+      "badge": "milestone",
+      "badgeLabel": "Milestone",
+      "title": "Yann LeCun's AMI Labs Raises $1.03B — Europe's Largest Seed Round Ever",
+      "desc": "The legendary Meta AI chief left Zuckerberg's ship and just raised over a billion dollars for AMI Labs at a $3.5B valuation. Backed by Bezos Expeditions and Nvidia, the Paris-based startup is building 'world models' — AI that learns from reality, not just language. LeCun thinks LLMs are a dead end. Now he has the cash to prove it.",
+      "time": "5 min read",
+      "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/"
+    },
+    {
+      "type": "news",
+      "source": "TechCrunch / Investopedia",
+      "sourceEmoji": "📰",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Nvidia GTC 2026 Kicks Off Tomorrow — Here's What to Expect",
+      "desc": "Jensen Huang takes the SAP Center stage Monday at 11 AM PT for the 'Woodstock of AI.' Expect reveals on NemoClaw (open-source enterprise AI agents), new inference chips, Vera Rubin platform updates, and the Feynman GPU roadmap for 2028. 30,000 attendees from 190 countries. The keynote streams free.",
+      "time": "4 min read",
+      "url": "https://techcrunch.com/2026/03/12/how-to-watch-jensen-huangs-nvidia-gtc-2026-keynote/"
+    },
+    {
+      "type": "video",
+      "source": "Fireship",
+      "sourceEmoji": "📺",
+      "badge": "viral",
+      "badgeLabel": "Viral",
+      "title": "7 New Open Source AI Tools You Need Right Now",
+      "desc": "Fireship's latest hits 517K views in 3 days. Covers The Agency (agent templates for every startup role), Promptfoo (acquired by OpenAI — unit testing for prompts), Impeccable (17 commands to fix your AI-generated UI), Open Viking (agent memory database), Heretic (removes model censorship via obliteration), and Nano Chat (train your own LLM for $100).",
+      "time": "6 min watch",
+      "url": "https://www.youtube.com/watch?v=Xn-gtHDsaPY"
+    },
+    {
+      "type": "video",
+      "source": "TWIML AI Podcast",
+      "sourceEmoji": "📺",
+      "badge": "deep-dive",
+      "badgeLabel": "Deep Dive",
+      "title": "AI Trends 2026: OpenClaw Agents, Reasoning LLMs, and What's Next",
+      "desc": "Sam Charrington's latest TWIML episode breaks down the three forces reshaping AI right now: the OpenClaw agent explosion, the reasoning model wars (GPT-5.4 vs Claude Opus 4.6 vs Gemini 3.1), and why inference efficiency matters more than parameter counts. A solid 78-minute deep dive for anyone trying to make sense of the current landscape.",
+      "time": "78 min watch",
+      "url": "https://www.youtube.com/watch?v=f9jwTSfIPuM"
+    },
+    {
+      "type": "podcast",
+      "source": "My First Million",
+      "sourceEmoji": "🎙️",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "They Named a Billion-Dollar Startup with the Guy Who Named BlackBerry",
+      "desc": "Sam and Shaan bring on the naming expert behind BlackBerry, Febreze, and Swiffer to name a billion-dollar AI startup live on air. The episode digs into why strategic naming creates asymmetric advantage — Swiffer vs. Clorox ReadyMop is the perfect case study. Equal parts branding masterclass and entertainment.",
+      "time": "60 min listen",
+      "url": "https://www.mfmpod.com/we-named-a-billion-dollar-startup-with-the-guy-that-named-blackberry-febreeze-and-swiffer/"
+    },
+    {
+      "type": "podcast",
+      "source": "No Priors",
+      "sourceEmoji": "🎙️",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "From Coder to Manager: Navigating Agentic Engineering with Notion's Simon Last",
+      "desc": "Sarah Guo sits down with Notion co-founder Simon Last about their shift from writing assistant to autonomous agent platform. The key insight: Notion's agents don't just use tools — they autonomously build their own integrations and write code to finish tasks. Last argues we're moving from 'humans do the work' to 'humans manage a swarm of agents.'",
+      "time": "29 min listen",
+      "url": "https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688"
+    },
+    {
+      "type": "podcast",
+      "source": "AI Daily Brief",
+      "sourceEmoji": "🎙️",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "China's OpenClaw Gold Rush, Palantir's Military AI, and Amazon's AI Outage",
+      "desc": "Friday's AI Daily breaks down three colliding stories: China's OpenClaw agent craze turning everyday people into AI adopters, Palantir quietly embedding Claude into military planning despite the Anthropic-Pentagon standoff, and Amazon's AI-driven outage proving the price of unchecked rapid experimentation.",
+      "time": "2 min listen",
+      "url": "https://www.youtube.com/watch?v=99MOgsLkYeY"
+    },
+    {
+      "type": "research",
+      "source": "Stanford / Donald Knuth",
+      "sourceEmoji": "🔬",
+      "badge": "paper",
+      "badgeLabel": "Paper",
+      "title": "Donald Knuth's 'Claude's Cycles' — When AI Solved His Open Problem",
+      "desc": "The 87-year-old father of computer science published a paper titled 'Claude's Cycles' that opens with 'Shock! Shock!' Claude Opus 4.6 solved a graph theory problem Knuth had been stuck on for weeks while writing The Art of Computer Programming. The AI then produced a 'beautifully formatted and apparently flawless 14-page paper' with the full proof. This is a landmark moment.",
+      "time": "12 min read",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf"
+    },
+    {
+      "type": "tool",
+      "source": "Nvidia",
+      "sourceEmoji": "🛠️",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Nvidia Nemotron 3 Super: 120B Open Model for Agentic AI",
+      "desc": "Nvidia dropped a 120B-parameter open model with only 12B active parameters, a hybrid Mamba-Transformer architecture, 1M token context, and 5x throughput over previous gen. Built specifically for multi-agent AI systems that need reasoning, coding, and long-context. Already being used by Perplexity, and it's fully open-source.",
+      "time": "4 min read",
+      "url": "https://blogs.nvidia.com/blog/gtc-2026-news/"
+    }
+  ],
+  "watchingStories": [
+    {
+      "emoji": "⚖️",
+      "title": "The Anthropic-Pentagon Standoff Is Reshaping AI Policy",
+      "desc": "Anthropic's dual lawsuits against the Pentagon mark the first time a major AI company has gone to court over military AI use restrictions. The company refused to allow Claude for mass surveillance or autonomous weapons, and got slapped with a 'supply chain risk' label usually reserved for foreign adversaries. Meanwhile, the Pentagon is still using Claude in Iran operations. This tension between AI safety principles and national security demands will define the industry's relationship with government for years.",
+      "sources": ["NYT", "Axios", "Fortune"]
+    },
+    {
+      "emoji": "🇨🇳",
+      "title": "China's AI Agent Revolution Is Moving Faster Than America's",
+      "desc": "OpenClaw's viral adoption in China isn't just a tech story — it's a cultural phenomenon. The 'raise a lobster' craze, lines at Tencent HQ, and government security warnings all point to a country where everyday people are adopting AI agents faster than anywhere else. Tencent, Alibaba, Baidu, and ByteDance are all racing to build their own agent platforms. The Chinese government is both encouraging and nervous about the pace.",
+      "sources": ["Fortune", "AI Daily Brief", "Radical Data Science"]
+    },
+    {
+      "emoji": "🏗️",
+      "title": "The $3 Trillion AI Infrastructure Buildout Is Hitting Physical Limits",
+      "desc": "Morgan Stanley's report quantifies what everyone suspected: $3T in AI infrastructure investment by 2028, but a 9-18 gigawatt power shortfall in the U.S. alone. Tesla's Terafab announcement and Nvidia's GTC keynote tomorrow both underscore that the bottleneck has shifted from algorithms to atoms — power grids, chip fabs, and physical space. The companies that solve energy and manufacturing constraints win the next decade.",
+      "sources": ["Morgan Stanley", "Fortune", "Reuters", "Investopedia"]
+    },
+    {
+      "emoji": "🧠",
+      "title": "The 'Post-LLM' Movement Is Getting Serious Funding",
+      "desc": "Yann LeCun raising $1.03B for AMI Labs to build 'world models' isn't just one startup's funding round — it's validation of an entire counter-thesis to the LLM paradigm. LeCun left Meta because he thinks language models are a dead end. Nvidia's Nemotron hybrid architecture and Knuth's paper showing Claude solving open math problems both feed the debate: are LLMs hitting their ceiling, or just getting started?",
+      "sources": ["TechCrunch", "Reuters", "WSJ", "Stanford"]
+    }
+  ],
+  "developingItems": [
+    {
+      "type": "news",
+      "source": "Reuters / Fox Business",
+      "sourceEmoji": "📰",
+      "badge": "developing",
+      "badgeLabel": "Developing",
+      "title": "Meta Planning Sweeping 20% Layoffs as AI Costs Mount",
+      "desc": "Reuters reports Meta is preparing to cut up to 20% of its workforce — roughly 16,000 jobs — in what would be the company's largest restructuring since 2022. The layoffs are explicitly tied to AI infrastructure costs and the expectation that AI-assisted workers will replace many current roles. Senior executives have already been asked to prepare cost-cutting plans. Meta's response: 'This is a speculative report about theoretical approaches.' Sure it is.",
+      "time": "5 min read",
+      "url": "https://www.reuters.com/business/world-at-work/meta-planning-sweeping-layoffs-ai-costs-mount-2026-03-14/"
+    },
+    {
+      "type": "news",
+      "source": "WSJ / Bloomberg / CNBC",
+      "sourceEmoji": "📰",
+      "badge": "developing",
+      "badgeLabel": "Developing",
+      "title": "Musk Says xAI Must Be 'Rebuilt From the Foundations Up' as Co-Founders Flee",
+      "desc": "Only 2 of xAI's original 11 co-founders remain after another wave of departures this week. Musk admitted on X that 'xAI was not built right first time around' and is undergoing a complete reconstruction. The company just hired Cursor's product engineering leads to replace departing talent. Meanwhile, the coding division is underperforming and the Macrohard project has stalled.",
+      "time": "6 min read",
+      "url": "https://www.wsj.com/tech/musk-says-xai-must-be-rebuilt-as-co-founders-exit-47770dfa"
+    }
+  ]
+}

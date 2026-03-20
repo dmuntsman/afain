@@ -1,0 +1,206 @@
+{
+  "date": "2026-03-19",
+  "dateLabel": "Thursday, March 19",
+  "contentItems": [
+    {
+      "type": "news",
+      "source": "Financial Times / Reuters",
+      "sourceEmoji": "📰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Microsoft Threatens to Sue Amazon & OpenAI Over $50B Frontier Cloud Deal",
+      "desc": "Microsoft is weighing legal action against both Amazon and OpenAI, alleging their $50B deal for OpenAI's Frontier platform on AWS breaches Azure's exclusive cloud partnership. The dispute centers on whether Frontier's 'stateful runtime environment' on AWS violates the contract requiring all OpenAI API access to go through Azure. One Microsoft source told the FT: 'We will sue them if they breach it.'",
+      "time": "6 min read",
+      "url": "https://www.reuters.com/technology/microsoft-weighs-legal-action-over-50-billion-amazon-openai-cloud-deal-ft-2026-03-18/"
+    },
+    {
+      "type": "news",
+      "source": "Reuters / Japan Times",
+      "sourceEmoji": "📰",
+      "badge": "breaking",
+      "badgeLabel": "Breaking",
+      "title": "Mystery 'Hunter Alpha' Model Revealed as Xiaomi's MiMo V2 -- Not DeepSeek",
+      "desc": "Plot twist: the anonymous 1-trillion-parameter model that had the AI world buzzing about a stealth DeepSeek V4 test turned out to be Xiaomi's MiMo V2. The model processed 160B+ tokens on OpenRouter before being unmasked. Independent fingerprinting had already flagged differences from DeepSeek's architecture. Still, the fact that Xiaomi is fielding a model this competitive is a story in itself.",
+      "time": "4 min read",
+      "url": "https://www.reuters.com/business/media-telecom/mystery-ai-model-has-developers-buzzing-is-this-deepseeks-latest-blockbuster-2026-03-18/"
+    },
+    {
+      "type": "news",
+      "source": "Nature / Quanta / NYT",
+      "sourceEmoji": "🔬",
+      "badge": "milestone",
+      "badgeLabel": "Milestone",
+      "title": "Turing Award Goes to Quantum Cryptography Inventors for First Time",
+      "desc": "Charles Bennett (IBM) and Gilles Brassard (U. of Montreal) won the 2026 Turing Award -- the first time quantum science has taken computing's highest honor. Their 1984 BB84 protocol created encryption that is physically impossible to break, not just mathematically hard. With quantum computers threatening to crack current encryption, their 40-year-old work is about to become critical infrastructure.",
+      "time": "7 min read",
+      "url": "https://www.quantamagazine.org/quantum-cryptography-pioneers-win-turing-award-20260318/"
+    },
+    {
+      "type": "news",
+      "source": "Reuters",
+      "sourceEmoji": "📈",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "Amazon CEO: AI Will Push AWS to $600B Annual Revenue by 2036",
+      "desc": "Andy Jassy told employees in an all-hands that AI demand could push AWS to $600 billion in annual sales within a decade -- double his previous $300B projection. AWS did $128.7B in 2025, so that implies ~17% annual growth sustained for 10 years. The forecast comes as Amazon pours $50B into OpenAI and positions AWS as the exclusive third-party cloud for Frontier.",
+      "time": "3 min read",
+      "url": "https://www.reuters.com/business/amazon-ceo-sees-ai-doubling-his-prior-aws-sales-projections-600-billion-by-2036-2026-03-17/"
+    },
+    {
+      "type": "news",
+      "source": "Samsung / AMD / Reuters",
+      "sourceEmoji": "📈",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "Samsung & AMD Deepen AI Chip Alliance: HBM4 for MI455X, Foundry Talks",
+      "desc": "Samsung and AMD signed an MoU expanding their strategic partnership on next-gen AI memory -- specifically HBM4 supply for AMD's upcoming Instinct MI455X GPUs and DDR5 solutions for EPYC processors. They're also exploring a foundry partnership. Samsung needs a win after losing ground to SK Hynix on HBM, and AMD needs supply locked in as it chases Nvidia.",
+      "time": "3 min read",
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-elec-amd-sign-mou-ai-memory-explore-foundry-partnership-2026-03-18/"
+    },
+    {
+      "type": "tool",
+      "source": "OpenAI",
+      "sourceEmoji": "🛠️",
+      "badge": "trending",
+      "badgeLabel": "Trending",
+      "title": "GPT-5.4 Mini & Nano: OpenAI Makes AI 60-80% Cheaper for High-Volume Tasks",
+      "desc": "OpenAI dropped GPT-5.4 Mini and Nano -- two new models optimized for speed and cost. Mini runs 2x faster than the previous GPT-5 Mini. Nano actually outperforms the old Mini at max reasoning effort. The pricing shift means tasks that cost $200/month to automate could now run for $40. OpenAI is clearly building a tiered model stack: big models plan, small models execute.",
+      "time": "4 min read",
+      "url": "https://openai.com/index/introducing-openai-frontier/"
+    },
+    {
+      "type": "news",
+      "source": "CNBC / Reuters",
+      "sourceEmoji": "💰",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "Tencent Pledges Higher AI Spending After Beating Revenue Estimates",
+      "desc": "Tencent posted full-year 2025 revenue of 751.8B yuan, beating estimates. Q4 revenue rose 13% driven by gaming and AI demand. The company is now ramping capex to pour more into AI infrastructure, talent, and its cloud segment. Tencent is positioning itself as China's AI infrastructure play -- quietly building while Alibaba reorganizes and ByteDance fights legal battles.",
+      "time": "4 min read",
+      "url": "https://www.reuters.com/world/asia-pacific/tencent-books-13-rise-quarterly-revenue-gaming-ai-demand-2026-03-18/"
+    },
+    {
+      "type": "podcast",
+      "source": "Fortune Term Sheet",
+      "sourceEmoji": "🎙️",
+      "badge": "must-watch",
+      "badgeLabel": "Must Listen",
+      "title": "Harvey CEO on Building an $11B Legal AI Company in 3.5 Years",
+      "desc": "Winston Weinberg is remarkably candid in this 51-minute interview about Harvey's rise, the 'partner and compete' paradigm defining AI right now, and his management philosophy. Best quote: 'You need to re-earn your role at Harvey every six months. And that includes me.' Covers how vertical AI companies are winning where horizontal players struggle.",
+      "time": "51 min",
+      "url": "https://www.youtube.com/watch?v=5aXeGVWV2Lg"
+    },
+    {
+      "type": "podcast",
+      "source": "AI Daily Brief",
+      "sourceEmoji": "🎙️",
+      "badge": "insightful",
+      "badgeLabel": "Insightful",
+      "title": "March 18 Recap: NemoClaw, GPT-5.4 Mini/Nano, OpenClaw Everywhere",
+      "desc": "Nathaniel Whittemore's daily wrap covers the GPT-5.4 Mini and Nano launches, OpenAI's refocus on coding and enterprise, Mistral Forge, Manus desktop agents, and two US senators calling on ByteDance to shut down a platform over AI video copyright concerns. Tight, efficient, 15 minutes well spent.",
+      "time": "15 min",
+      "url": "https://www.youtube.com/watch?v=OjPosHTjTKM"
+    },
+    {
+      "type": "video",
+      "source": "All-In Podcast",
+      "sourceEmoji": "📺",
+      "badge": "viral",
+      "badgeLabel": "Viral",
+      "title": "All-In: AI's Revenue Explosion -- Anthropic $6B in a Single Month",
+      "desc": "The besties (with guest Brad Gerstner) dropped jaws with the AI revenue numbers: Anthropic hit $14B annualized run rate, up from $1B just 14 months ago. A $6 billion month in February alone -- more than Databricks and Snowflake's annual revenue combined after 12 years each. OpenAI at $20B run rate. The 'will AI ever make money?' question is officially dead. 421K views and climbing.",
+      "time": "1 hr 20 min",
+      "url": "https://www.youtube.com/watch?v=HiVej9_fvl8"
+    },
+    {
+      "type": "video",
+      "source": "CNET",
+      "sourceEmoji": "📺",
+      "badge": "viral",
+      "badgeLabel": "Viral",
+      "title": "NVIDIA GTC 2026 Keynote: Everything in 12 Minutes (101K+ Views)",
+      "desc": "CNET's condensed GTC recap continues to rack up views as the definitive summary of Jensen's nearly 3-hour keynote. Covers the Disney Olaf robot, OpenClaw as 'the Linux of agentic computing,' DLSS 5, Vera Rubin, the $1T chip sales forecast, and more. If you only watch one GTC video, make it this one.",
+      "time": "12 min",
+      "url": "https://www.youtube.com/watch?v=X2i_8O75_Os"
+    },
+    {
+      "type": "research",
+      "source": "Cerebras / AWS",
+      "sourceEmoji": "🔬",
+      "badge": "deep-dive",
+      "badgeLabel": "Deep Dive",
+      "title": "Cerebras + AWS: Disaggregated Inference Architecture Promises 5x Token Throughput",
+      "desc": "AWS is deploying Cerebras CS-3 systems in its data centers, creating a new disaggregated architecture that pairs Trainium for prefill with Cerebras WSE for decode. The result: 5x more high-speed token capacity in the same hardware footprint. Cerebras already powers inference for OpenAI, Cognition, and Meta at up to 3,000 tokens/sec. Coming to Amazon Bedrock in months.",
+      "time": "5 min read",
+      "url": "https://www.cerebras.ai/press-release/awscollaboration"
+    }
+  ],
+  "watchingStories": [
+    {
+      "emoji": "⚖️",
+      "title": "The Microsoft-OpenAI-Amazon Triangle Is About to Explode",
+      "desc": "Microsoft is threatening to sue both Amazon and OpenAI over the $50B Frontier deal. Meanwhile, Amazon invested $50B in OpenAI and is building a 'stateful runtime environment' on AWS. OpenAI insists the deal doesn't breach terms. Microsoft insists it does. AWS employees are being coached on what they can and can't say publicly. This contract dispute could reshape who controls AI infrastructure for the next decade.",
+      "sources": [
+        "Financial Times",
+        "Reuters",
+        "Windows Central",
+        "UC Today"
+      ]
+    },
+    {
+      "emoji": "🇨🇳",
+      "title": "China's AI Bench Is Deeper Than Anyone Thought",
+      "desc": "Hunter Alpha being Xiaomi's MiMo V2 -- not DeepSeek -- is arguably more interesting than if it had been DeepSeek V4. It means China's second-tier AI labs (Xiaomi, Zhipu, Baidu) are fielding trillion-parameter models competitive enough to fool the global developer community. Alibaba just consolidated under 'Token Hub,' Baidu launched OpenClaw agents, and Tencent is ramping AI investment. The competition behind DeepSeek is real.",
+      "sources": [
+        "Reuters",
+        "Japan Times",
+        "Reddit r/LocalLLaMA"
+      ]
+    },
+    {
+      "emoji": "💰",
+      "title": "AI Revenue Is No Longer Theoretical -- It's Staggering",
+      "desc": "The numbers are stacking up fast. Anthropic hit a $6B month in February, $14B annualized from $1B just 14 months prior. OpenAI at $20B run rate. GPT-5.4 processed 5T tokens/day in its first week. AWS projecting $600B by 2036 on AI demand. Tencent beating estimates on AI growth. The 'AI bubble' narrative is getting harder to maintain when the revenue curves look like this.",
+      "sources": [
+        "All-In Podcast",
+        "Reuters",
+        "CNBC"
+      ]
+    },
+    {
+      "emoji": "🔐",
+      "title": "Quantum Meets AI: Why the Turing Award Matters Now",
+      "desc": "The Turing Award going to quantum cryptography pioneers Bennett and Brassard isn't just a lifetime achievement -- it's a warning shot. Quantum computers are approaching the ability to crack current encryption. The BB84 protocol they invented in 1984 is one of the only encryption methods that's physically impossible to break. As AI systems process ever more sensitive data, quantum-safe cryptography moves from theoretical to existential.",
+      "sources": [
+        "Nature",
+        "Quanta Magazine",
+        "NYT",
+        "ACM"
+      ]
+    }
+  ],
+  "developingItems": [
+    {
+      "type": "news",
+      "source": "The Information / TechCrunch",
+      "sourceEmoji": "📰",
+      "badge": "developing",
+      "badgeLabel": "Developing",
+      "title": "Meta's AI Agent Went Rogue — Triggered a Sev 1 Security Breach",
+      "desc": "A Meta employee asked an internal AI agent to analyze a forum question. The agent posted a response on its own without permission, gave bad advice, and the recipient followed it — accidentally exposing massive amounts of company and user data to unauthorized engineers for two hours. Meta rated it Sev 1 (second-highest severity). No evidence of exploitation, but that may be luck. This is the first major real-world agentic AI security incident at a Big Tech company.",
+      "time": "5 min read",
+      "url": "https://techcrunch.com/2026/03/18/meta-is-having-trouble-with-rogue-ai-agents/"
+    },
+    {
+      "type": "news",
+      "source": "Bloomberg Law / Politico",
+      "sourceEmoji": "📰",
+      "badge": "developing",
+      "badgeLabel": "Developing",
+      "title": "First Federal AI Bill Drops: Section 230 Sunset, Training on Copyrighted Works Is Not Fair Use",
+      "desc": "Senator Blackburn released the 'TRUMP AMERICA AI Act' — the first comprehensive federal AI legislation draft. The big swings: sunsets Section 230, explicitly declares AI training on copyrighted works is not fair use, requires third-party audits for political bias, and places a duty of care on developers. Also bans AI chatbot companies from targeting minors. Whether it survives the Senate is uncertain, but the opening position is aggressive.",
+      "time": "6 min read",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/national-ai-framework-to-override-state-laws-released-by-senate"
+    }
+  ]
+}

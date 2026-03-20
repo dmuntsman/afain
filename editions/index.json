@@ -1,0 +1,41 @@
+{
+  "currentEdition": "2026-03-19",
+  "editions": [
+    {
+      "date": "2026-03-19",
+      "dateLabel": "Thursday, March 19",
+      "itemCount": 12,
+      "highlights": ["Microsoft threatens to sue OpenAI + Amazon", "Hunter Alpha revealed as Xiaomi MiMo V2", "Turing Award to quantum cryptography", "Anthropic $6B in one month"]
+    },
+    {
+      "date": "2026-03-18",
+      "dateLabel": "Wednesday, March 18",
+      "itemCount": 13,
+      "highlights": ["Microsoft Copilot reorg (6M vs 440M users)", "OpenAI kills side quests", "Grok deepfake lawsuit (4.4M images)", "Trustpilot 4x profit from AI search"]
+    },
+    {
+      "date": "2026-03-17",
+      "dateLabel": "Tuesday, March 17",
+      "itemCount": 13,
+      "highlights": ["Jensen's $1T chip forecast", "Groq 3 LPU + NemoClaw launch", "Disney's Olaf robot steals GTC", "OpenAI & Anthropic PE arms race"]
+    },
+    {
+      "date": "2026-03-16",
+      "dateLabel": "Monday, March 16",
+      "itemCount": 13,
+      "highlights": ["Nvidia GTC keynote today", "Meta 20% layoffs + Avocado flop", "xAI co-founder exodus", "Humanity's Last Exam"]
+    },
+    {
+      "date": "2026-03-15",
+      "dateLabel": "Sunday, March 15",
+      "itemCount": 13,
+      "highlights": ["Anthropic sues Pentagon", "Morgan Stanley AI warning", "OpenClaw China craze", "Nvidia GTC preview"]
+    },
+    {
+      "date": "2026-03-11",
+      "dateLabel": "Wednesday, March 11",
+      "itemCount": 13,
+      "highlights": ["Anthropic Institute launch", "Meta custom AI chips", "US military AI in Iran", "Rick Beato on AI"]
+    }
+  ]
+}
